@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796293430|3905739';
+const CACHE_VERSION = '1796293816|4062760';
 /** @type {string} */
 const CACHE_PREFIX = '墨境狂潮 · Inkrealm -sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
